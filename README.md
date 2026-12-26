@@ -73,7 +73,7 @@
 ## Testing Transparency & Academic Citation (APA 7th & BibTeX)
 
 - **Deterministic Core vs. Optional AI Boundary:** All library indexing, 9-slot coding, REFI-QDA `.qdpx` round-trips, graph math, `.docx`/`.tex`/`.qmd`/`.typ` compilation, quote-to-PDF provenance matching, and `_IRB_Key_Local_Only` scrubbing execute in deterministic local code. Where optional BYOK or local Ollama models are invoked, model outputs are treated as untrusted proposals checked against deterministic text-layer matching or human diff-before-apply review.
-- **Inspectable Repository Tests & Public Beta Scope:** Every repository documents its runnable offline test suite (`867` automated unit and regression assertions across the 16 repositories, run on GitHub Actions CI with `0` live LLM or external network calls), cross-suite integration checks, and candid Public Beta scope limits inside its root `TESTING.md` file alongside `CITATION.cff`, `CONTRIBUTING.md`, and `SECURITY.md`.
+- **Inspectable Repository Tests & Public Beta Scope:** Every repository documents its runnable offline test suite (`879` automated unit and regression assertions across the 16 repositories, run on GitHub Actions CI with `0` live LLM or external network calls), cross-suite integration checks, and candid Public Beta scope limits inside its root `TESTING.md` file alongside `CITATION.cff`, `CONTRIBUTING.md`, and `SECURITY.md`.
 
 **APA 7th Edition (§10.10 Computer Software: Suite Citation):**
 > Aporia Atelier. (2026). *Aporia Atelier scholarly research suite* (Public Beta) [Computer software]. https://aporiaatelier.org
