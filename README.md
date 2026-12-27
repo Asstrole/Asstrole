@@ -4,14 +4,14 @@
 <br>
 <img src="docs/aporia-atelier-orb.svg" width="148" alt="Aporia Atelier Emblem (Beta)">
 <br>
-<img src="docs/release-date-badge.svg" height="26" alt="Public Beta Release · December 25, 2026">
+<img src="docs/release-date-badge.svg" height="26" alt="Public Beta · Zotero 7–11 &amp; Obsidian">
 
 <h1>Aporia Atelier · Scholarly Research Suite</h1>
 
 <p><strong>Local-First, Verbatim-Grounded Research Infrastructure for Obsidian &amp; Zotero 7–11</strong><br>
 <sub>16 Open-Source Repositories · Zero Cloud Lock-In · Shared Pure-JS Cores · Offline-First Architecture</sub></p>
 
-<p><sub><strong>Jump to:</strong> <a href="#the-l0--l5-research-pipeline">L0–L5 Pipeline</a> · <a href="#choose-your-starting-path">Starting Paths</a> · <a href="#core-design-commitments">Design Commitments</a> · <a href="#testing-transparency--academic-citation-apa-7th--bibtex">Testing &amp; Cite (APA 7)</a></sub></p>
+<p><sub><strong>Jump to:</strong> <a href="SCHEMA.md">Open Schema (SCHEMA.md)</a> · <a href="#the-l0--l5-research-pipeline">L0–L5 Pipeline</a> · <a href="#choose-your-starting-path">Starting Paths</a> · <a href="#core-design-commitments">Design Commitments</a> · <a href="#testing-transparency--academic-citation-apa-7th--bibtex">Testing &amp; Cite (APA 7)</a></sub></p>
 
 </div>
 
@@ -56,7 +56,8 @@
 
 - **Zotero-Only Researcher:** Install `zotero-library-sentinel` (`L0`), `zotero-taxonomy-notetaker` (`L1`), `zotero-taxonomy-triage` (`L2`), `zotero-taxonomy-constellation` (`L3`), `zotero-citation-provenance` (`L4`), and `zotero-atelier-organon` (`L5`), with zero Obsidian required.
 - **Obsidian-Only Researcher:** Install `obsidian-taxonomy-notetaker` (`L1`), `obsidian-qualitative-studio` (`L1.5`), `obsidian-taxonomy-triage` (`L2`), `obsidian-taxonomy-constellation` (`L3`), `obsidian-evidence-loom` (`L3.5`), `obsidian-citation-provenance` (`L4`), and `obsidian-atelier-organon` (`L5`), with zero Zotero required.
-- **Full Hybrid Zotero + Obsidian Researcher:** Pair **Zotero Desk** (`L0`) with **Taxonomy Triage for Zotero** (`L2`) for zero-API-key local 2-way auto-sync over `localhost:23119`, unified `Aporia Atelier` Suite columns on both sides, and exact-coordinate PDF jump-backs.
+- **Standalone Zotero ↔ Agent ↔ NotebookLM Researcher (`Zero Obsidian Required`):** Run `uvx aporia-atelier-mcp --install-antigravity-plugin --mode zotero-only` and load the bundled Manifest V3 `notebooklm.google.com` Firefox/Chromium extension (`browser-extension/`) to compile 350k-word `[p. X | @citekey]` packets and save verified syntheses straight back into Zotero 7–11.
+- **Full Hybrid Zotero + Obsidian Researcher:** Pair **Zotero Desk** (`L0`) with **any** Aporia Zotero 7–11 add-on (`L0` Sentinel, `L1` Note-Taker, `L2` Triage, etc.) for zero-API-key local 2-way auto-sync over `localhost:23119`, calm single-Orb left-ribbon quick-launching, and user-customizable plain-English YAML properties ([SCHEMA.md](SCHEMA.md)).
 - **Try Everything Free (`$0.00` Offline Demos):** Every major plugin ships with a built-in one-click offline demo (Interactive PDF Sandbox, Sample Hygiene Audit, Playable 24s Audio Interview, 60-Second Live Playground, 8-Paper Constellation Corpus, Evidence Loom Demo, Citation Provenance Demo, and Organon Offline Demo).
 
 ---
@@ -73,7 +74,7 @@
 ## Testing Transparency & Academic Citation (APA 7th & BibTeX)
 
 - **Deterministic Core vs. Optional AI Boundary:** All library indexing, 9-slot coding, REFI-QDA `.qdpx` round-trips, graph math, `.docx`/`.tex`/`.qmd`/`.typ` compilation, quote-to-PDF provenance matching, and `_IRB_Key_Local_Only` scrubbing execute in deterministic local code. Where optional BYOK or local Ollama models are invoked, model outputs are treated as untrusted proposals checked against deterministic text-layer matching or human diff-before-apply review.
-- **Inspectable Repository Tests & Public Beta Scope:** Every repository documents its runnable offline test suite (`885` automated unit and regression assertions across the 16 repositories, run on GitHub Actions CI with `0` live LLM or external network calls), cross-suite integration checks, and candid Public Beta scope limits inside its root `TESTING.md` file alongside `CITATION.cff`, `CONTRIBUTING.md`, and `SECURITY.md`.
+- **Inspectable Repository Tests & Public Beta Scope:** Every repository documents its runnable offline test suite (`892` automated unit and regression assertions across the 16 repositories, run on GitHub Actions CI with `0` live LLM or external network calls), cross-suite integration checks, and candid Public Beta scope limits inside its root `TESTING.md` file alongside `CITATION.cff`, `CONTRIBUTING.md`, and `SECURITY.md`.
 
 **APA 7th Edition (§10.10 Computer Software: Suite Citation):**
 > Aporia Atelier. (2026). *Aporia Atelier scholarly research suite* (Public Beta) [Computer software]. https://aporiaatelier.org
